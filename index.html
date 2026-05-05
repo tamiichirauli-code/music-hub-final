@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Hub</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<script type="module" src="js/app.js"></script>
+<body>
+    <nav>
+        <div class="logo">MusicHub</div>
+        <ul class="nav-links">
+            <li><a href="#home">მთავარი</a></li>
+            <li><a href="#library">ბიბლიოთეკა</a></li>
+            <li><a href="#favorites">ფავორიტები</a></li>
+            <li><a href="#about">შესახებ</a></li>
+            <li><a href="#contact">კონტაქტი</a></li>
+        </ul>
+        <div id="user-info"></div> 
+    </nav>
+ <main>
+
+        <section id="home" class="page-section">
+           <div class="hero-content">
+                <h1 id="welcome-title">მოგესალმებით MusicHub-ზე</h1>
+                <p class="hero-subtitle">აღმოაჩინე შენი საყვარელი ჟანრების ისტორია და რიტმები ერთ სივრცეში.</p> <!-- ეს დაამატეთ -->
+            <div class="auth-box">
+                <input type="text" id="username-input" placeholder="შეიყვანე შენი სახელი">
+                <button id="save-user-btn">დაიწყე მოგზაურობა</button>
+            </div>
+          </div>
+        </section>
+    
+        <section id="library" class="page-section">
+            <h2>აღმოაჩინე მუსიკა</h2>
+            <div class="filters">
+                <button class="filter-btn" data-genre="All">All</button>
+                <button class="filter-btn" data-genre="Jazz">Jazz</button>
+                <button class="filter-btn" data-genre="Classical">Classical</button>
+                <button class="filter-btn" data-genre="Pop">Pop</button>
+                <button class="filter-btn" data-genre="R&B">R&B</button>
+                <button class="filter-btn" data-genre="House">House</button>
+            </div>
+            
+            <div id="loader" class="hidden">იტვირთება მუსიკალური სამყარო...</div>
+            
+            <div id="music-container" class="music-grid">
+            </div>
+        </section>
+
+        <section id="favorites" class="page-section">
+            <h2>ჩემი ფლეილისტი</h2>
+            <div id="fav-summary"></div> 
+            <div id="favorites-container" class="music-grid">
+            </div>
+        </section>
+
+        <section id="about" class="page-section">
+            <h2>პროექტის შესახებ</h2>
+            <p>MusicHub — ეს არის შენი მეგზური მუსიკალურ სამყაროში. ჩვენ შევქმენით სივრცე, სადაც ყველა ჟანრი, კლასიკური ჰანგებიდან თანამედროვე ექსპერიმენტულ ჟღერადობამდე, ერთ პლატფორმაზეა გაერთიანებული. ჩვენი მიზანია, დაგეხმაროთ ახალი მუსიკის აღმოჩენაში და იმ მრავალფეროვნების შეგრძნებაში, რასაც სამყაროს რიტმები გვთავაზობს.</p>
+        </section>
+
+        <section id="contact" class="page-section">
+            <h2>კონტაქტი</h2>
+            <form id="contact-form">
+                <input type="email" id="contact-email" placeholder="შენი მეილი" required>
+                <textarea id="contact-msg" placeholder="შეტყობინება"></textarea>
+                <button type="submit">გაგზავნა</button>
+            </form>
+        </section>
+    </main>
+
+    <div id="music-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-details"></div>
+        </div>
+    </div>
+    
+   
+</body>
+</html>
